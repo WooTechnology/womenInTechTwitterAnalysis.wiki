@@ -2,7 +2,7 @@ Welcome to the  _**Women In Tech : Twitter Analysis**_ wiki!
 
 ## Description:
 
-##### This project involves mining of developer data from twitter, processing it to find answers to the following questions:
+#### This project involves mining of developer data from twitter, processing it to find answers to the following questions:
 
 - What is the total number of male vs female vs non binary genders who indicate their interest in technology?
 
