@@ -1,11 +1,14 @@
 ## Created for-
 ***
 
-Wootech:
+_**Wootech:**_
 
 ## Project Developers-
 ***
 
-Ambika:
-Aditya:
-Pranjal (Mentor):
+**Ambika:**
+
+**Aditya:**
+
+**Pranjal (Mentor):**
+
