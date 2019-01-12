@@ -18,5 +18,5 @@ Welcome to the  _**Women In Tech : Twitter Analysis**_ wiki!
 
 - What companies do these people work in and how is the gender split?
 
-## Project by: Ambika and Adityah
-## Mentor - Pranjal Rastogi
+### Project by: Ambika and Adityah
+### Mentor - Pranjal Rastogi
