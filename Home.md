@@ -1,5 +1,5 @@
 Welcome to the  _**Women In Tech : Twitter Analysis**_ wiki!
-# Project: Women In Tech : Twitter Analysis
+
 ## Description:
 
 ##### This project involves mining of developer data from twitter, processing it to find answers to the following questions:
